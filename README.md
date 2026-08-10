@@ -1,4 +1,4 @@
-# Pakwan & Kantawat Wedding Seat Assignment
+# Wedding Seat Assignment
 
 Responsive React + TypeScript wedding seat assignment app using a local JSON file as the single source of truth.
 
